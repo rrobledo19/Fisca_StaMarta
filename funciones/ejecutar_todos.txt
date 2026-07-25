@@ -1,0 +1,11 @@
+@C:\Declaraciones\funciones\10pkg_gi_declaraciones_funciones_2 (PAQUETE NUEVO).sql;
+@C:\Declaraciones\funciones\11pkg_gi_declaraciones_utlddes_fnc_co_cncptos_antriores.sql;
+@C:\Declaraciones\funciones\1pkg_gi_declaraciones_funciones_fnc_ca_fecha_limite.sql;
+@C:\Declaraciones\funciones\24pkg_gi_declaraciones_fnc_ca_vlor_dscnto_crrccion.sql;
+@C:\Declaraciones\funciones\25pkg_gi_declaraciones_fnc_co_valor_descuento.sql;
+@C:\Declaraciones\funciones\2pkg_gi_declaraciones_funciones_fnc_vl_fecha_limite.sql;
+@C:\Declaraciones\funciones\3pkg_gi_declaraciones_funciones_fnc_co_cncpto_intrs_vlddo.sql;
+@C:\Declaraciones\funciones\4pkg_gi_declaraciones_funciones_fnc_co_cncpto_intrs_vlddo_2.sql;
+@C:\Declaraciones\funciones\7pkg_gi_sanciones_fnc_ca_valor_sancion.sql;
+@C:\Declaraciones\funciones\8pkg_gi_declaraciones_funciones_fnc_co_valor_sancion.sql;
+@C:\Declaraciones\funciones\9pkg_re_documentos_fnc_cl_descuento_x_vgncia_prdo.sql;
