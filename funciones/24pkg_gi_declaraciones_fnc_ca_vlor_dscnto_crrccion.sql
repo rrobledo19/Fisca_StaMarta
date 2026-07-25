@@ -104,5 +104,6 @@
 		end loop;
 	exception
 		when others then
+			pkg_sg_log.prc_rg_log(v_cdgo_clnte, null, 'fnc_ca_vlor_dscnto_crrccion', 0, SQLERRM, 9);
 			null;
 	end fnc_ca_vlor_dscnto_crrccion;

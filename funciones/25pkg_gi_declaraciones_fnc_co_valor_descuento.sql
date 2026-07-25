@@ -111,5 +111,6 @@
 		end if;
 	exception
 		when others then
+			pkg_sg_log.prc_rg_log(v_cdgo_clnte, null, 'fnc_co_valor_descuento', 0, SQLERRM, 9);
 			null;
 	end fnc_co_valor_descuento;
